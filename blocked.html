@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Blocked</title>
+    <link rel="stylesheet" href="blocked.css">
+  </head>
+  <body>
+    <main class="blocked-shell">
+      <h1>YouTube is blocked</h1>
+      <p id="blockedStatus">Checking break status...</p>
+      <div id="blockedCountdown" class="blocked-countdown">3</div>
+      <div class="button-row">
+        <button id="breakButton" type="button">Give me a break</button>
+        <button id="safePageButton" type="button">Open a blank page</button>
+        <button id="optionsButton" type="button">Options</button>
+      </div>
+      <p class="small-note">You get 3 YouTube breaks per local day. Each break lasts 20 minutes.</p>
+    </main>
+
+    <script src="blocked.js"></script>
+  </body>
+</html>

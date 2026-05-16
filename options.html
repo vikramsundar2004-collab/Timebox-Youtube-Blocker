@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Blocker Options</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="options-shell">
+      <h1>YouTube Blocker Options</h1>
+
+      <section class="start-panel">
+        <h2>Break policy</h2>
+        <p id="policyText">Checking status...</p>
+        <button id="breakButton" type="button">Give me a break</button>
+        <button id="endBreakButton" type="button">End break now</button>
+      </section>
+
+      <section class="settings-panel">
+        <h2>Settings</h2>
+        <label class="checkbox-row">
+          <input id="closeTabsInput" type="checkbox">
+          <span>Move open YouTube tabs to the blocked page when a break ends</span>
+        </label>
+
+        <button id="saveButton" type="button">Save options</button>
+      </section>
+
+      <p id="messageText" role="status"></p>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>

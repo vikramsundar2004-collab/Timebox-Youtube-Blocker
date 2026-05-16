@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Blocker</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="topbar">
+        <div>
+          <h1>YouTube Blocker</h1>
+          <p id="statusText">Checking status...</p>
+        </div>
+        <button id="optionsButton" class="icon-button" type="button" title="Options" aria-label="Options">...</button>
+      </header>
+
+      <section id="blockedPanel" class="panel" hidden>
+        <div class="quota-box">
+          <div class="quota-number" id="breaksRemainingText">3</div>
+          <div>
+            <div class="quota-label">breaks left today</div>
+            <div class="meta">Each break unlocks YouTube for 20 minutes.</div>
+          </div>
+        </div>
+
+        <button id="breakButton" class="primary-button" type="button">Give me a break</button>
+        <p id="limitText" class="meta" hidden>Blocking protocol is active. You have used all 3 breaks today.</p>
+      </section>
+
+      <section id="breakPanel" class="panel" hidden>
+        <div class="countdown" id="countdownText">--:--</div>
+        <div class="meta" id="endTimeText"></div>
+        <div class="meta" id="usedText"></div>
+        <button id="endBreakButton" class="secondary-button" type="button">End break now</button>
+      </section>
+
+      <p id="messageText" class="message" role="status"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

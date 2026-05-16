@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 330px;
+  color: #171717;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.popup-shell {
+  padding: 14px;
+}
+
+.topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+}
+
+#statusText {
+  color: #555555;
+  font-size: 13px;
+}
+
+.icon-button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #d6d6d6;
+  border-radius: 6px;
+  color: #171717;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.panel {
+  display: grid;
+  gap: 10px;
+}
+
+.quota-box {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.quota-number {
+  min-width: 54px;
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.quota-label {
+  color: #171717;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.field-label {
+  color: #333333;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.duration-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 8px;
+}
+
+input[type="number"],
+input[type="text"] {
+  width: 100%;
+  min-height: 36px;
+  border: 1px solid #cfcfcf;
+  border-radius: 6px;
+  padding: 7px 9px;
+  color: #171717;
+  background: #ffffff;
+}
+
+.preset-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.secondary-button,
+.primary-button,
+.danger-button {
+  min-height: 36px;
+  border: 1px solid #cfcfcf;
+  border-radius: 6px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.secondary-button {
+  color: #171717;
+  background: #f6f6f6;
+}
+
+.primary-button {
+  border-color: #111111;
+  color: #ffffff;
+  background: #111111;
+  font-weight: 700;
+}
+
+.danger-button {
+  border-color: #b3261e;
+  color: #ffffff;
+  background: #b3261e;
+}
+
+.checkbox-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 8px;
+  color: #333333;
+  font-size: 13px;
+}
+
+.countdown {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 14px 10px;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 1;
+}
+
+.meta {
+  color: #555555;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.early-stop {
+  display: grid;
+  gap: 8px;
+  margin-top: 4px;
+  padding-top: 10px;
+  border-top: 1px solid #e6e6e6;
+}
+
+.message {
+  min-height: 18px;
+  margin-top: 12px;
+  color: #7a1d16;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}

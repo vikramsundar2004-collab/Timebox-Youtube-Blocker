@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #171717;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.options-shell {
+  width: min(560px, calc(100vw - 32px));
+  margin: 40px auto;
+  display: grid;
+  gap: 18px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+  color: #555555;
+  line-height: 1.45;
+}
+
+.start-panel,
+.settings-panel {
+  display: grid;
+  gap: 14px;
+  border: 1px solid #dedede;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.field-label {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.duration-row {
+  display: grid;
+  grid-template-columns: minmax(120px, 220px) auto;
+  align-items: center;
+  gap: 8px;
+}
+
+input[type="number"] {
+  min-height: 38px;
+  border: 1px solid #cfcfcf;
+  border-radius: 6px;
+  padding: 8px 10px;
+  color: #171717;
+  background: #ffffff;
+  font: inherit;
+}
+
+.checkbox-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 8px;
+  color: #333333;
+}
+
+button {
+  width: fit-content;
+  min-height: 38px;
+  border: 1px solid #111111;
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: #ffffff;
+  background: #111111;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#messageText {
+  min-height: 18px;
+  margin: 0;
+  color: #255c2f;
+}

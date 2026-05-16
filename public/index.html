@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Timebox YouTube Blocker</title>
+    <meta name="description" content="Buy Timebox YouTube Blocker, a Chrome extension that blocks YouTube by default and gives three 20-minute breaks per day.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">
+        <span class="brand-mark">T</span>
+        <span>Timebox YouTube Blocker</span>
+      </a>
+      <nav>
+        <a href="#how">How it works</a>
+        <a href="/access.html">Already paid?</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <h1>Block YouTube by default. Keep three short breaks.</h1>
+          <p>Timebox YouTube Blocker is a real Chrome extension that redirects YouTube unless you spend one of your three daily 20-minute breaks.</p>
+          <div class="buy-row">
+            <button id="checkoutButton" class="primary-button" type="button">Get the extension for $5</button>
+            <a class="secondary-link" href="/access.html">I already paid</a>
+          </div>
+          <p id="checkoutMessage" class="message" role="status"></p>
+        </div>
+
+        <figure class="product-visual">
+          <img src="/assets/product-preview.png" alt="Preview of the Timebox YouTube Blocker website and extension popup">
+        </figure>
+      </section>
+
+      <section id="how" class="section">
+        <div class="section-heading">
+          <h2>Designed for one job</h2>
+          <p>No feeds, no loophole button, no complicated setup.</p>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <h3>Blocked first</h3>
+            <p>YouTube starts blocked automatically after the extension is loaded.</p>
+          </article>
+          <article>
+            <h3>Three breaks</h3>
+            <p>Each day includes three 20-minute breaks. Breaks cannot be extended or stacked.</p>
+          </article>
+          <article>
+            <h3>Paid once</h3>
+            <p>Pay $5 on this site. Existing customers can recover access by email.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section purchase-flow">
+        <div>
+          <h2>What happens after checkout</h2>
+          <p>Stripe handles payment. This site verifies the paid Checkout Session, creates a download token, and serves the real extension package.</p>
+        </div>
+        <ol>
+          <li>Pay with Stripe Checkout.</li>
+          <li>Download the extension package.</li>
+          <li>Load it in Chrome or publish the same package to the Chrome Web Store as a free listing.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>One-time purchase: $5.</span>
+      <a href="/access.html">Recover paid access</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
