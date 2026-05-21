@@ -2,6 +2,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
+    "stripe:listen": "stripe listen --forward-to localhost:4242/api/webhook",
     "build:extension": "node scripts/build-extension-zip.js",
     "check": "node scripts/check-extension.js && node --check background.js && node --check content-blocker.js && node --check popup.js && node --check blocked.js && node --check options.js && node --check server.js && node --check public/app.js && node --check public/success.js && node --check public/access.js && node --check scripts/build-extension-zip.js",
     "smoke": "node scripts/smoke-test-extension.js"

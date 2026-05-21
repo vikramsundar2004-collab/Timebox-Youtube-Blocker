@@ -74,6 +74,12 @@ Set these values in `.env` before taking real payments:
 
 The site charges $5 with Stripe Checkout, fulfills paid Checkout Sessions, creates 24-hour download links, and lets already-paid users recover access by email at `/access.html`.
 
+Full Stripe setup checklist:
+
+```text
+docs\STRIPE_SETUP.md
+```
+
 Build a clean extension zip:
 
 ```powershell
